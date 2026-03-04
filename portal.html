@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Tech Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body id="top">
+
+<header>
+    <h2><strong>Tech Portal: Semantica e Renderização em HTML</strong></h1>
+    <p>
+        Esta página explica de forma técnica e organizada como ocorre a
+        <strong>renderização de uma página web</strong>, desde a construção do 
+        <em>DOM</em> até o <mark>Paint</mark>.
+    </p>
+
+    <nav>
+        <ul>
+            <li><a href="#dom">Construção do DOM</a></li>
+            <li><a href="#cssom">Construção do CSSOM</a></li>
+            <li><a href="#render">Render Tree</a></li>
+            <li><a href="#layout">Layout e Paint</a></li>
+        </ul>
+    </nav>
+</header>
+
+<hr>
+
+<main>
+
+<section id="dom">
+    <h2>Construção do DOM</h2>
+
+    <article>
+        <h3>O que é DOM?</h3>
+        <p>
+            O <abbr title="Document Object Model">DOM</abbr> é a representação em árvore
+            do documento HTML. O navegador faz o parsing do HTML e cria nós que
+            representam cada elemento.
+        </p>
+
+        <pre>
+&lt;html&gt;
+  &lt;body&gt;
+    &lt;h1&gt;Título&lt;/h1&gt;
+  &lt;/body&gt;
+&lt;/html&gt;
+        </pre>
+
+        <p>Exemplo simples em <code>HTML</code> que gera nós no DOM.</p>
+    </article>
+
+    <figure>
+        <picture>
+            <source media="(max-width: 600px)" srcset="images/imageDom.jpg">
+            <img src="images/imageDom.jpg"
+                 alt="Representação visual da árvore DOM"
+                 width="500"
+                 height="300"
+                 loading="lazy" id="image">
+        </picture>
+        <figcaption>Exemplo ilustrativo de uma árvore DOM.</figcaption>
+    </figure>
+
+</section>
+
+<hr>
+
+<section id="cssom">
+    <h2>Construção do CSSOM</h2>
+
+    <p>
+        O <strong>CSSOM</strong> é a árvore criada a partir da interpretação dos
+        arquivos CSS. Ele define como os elementos do DOM devem ser exibidos.
+    </p>
+
+    <blockquote cite="https://developer.mozilla.org/pt-BR/docs/Web/CSS">
+        Segundo a MDN, o CSSOM é a estrutura que representa as regras CSS
+        aplicadas ao documento, permitindo sua manipulação via JavaScript.
+    </blockquote>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Aspecto</th>
+                <th>DOM</th>
+                <th>CSSOM</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Origem</td>
+                <td>HTML</td>
+                <td>CSS</td>
+            </tr>
+            <tr>
+                <td>Representa</td>
+                <td>Estrutura do conteúdo</td>
+                <td>Estilos e regras visuais</td>
+            </tr>
+            <tr>
+                <td>Formato</td>
+                <td>Árvore de nós</td>
+                <td>Árvore de regras</td>
+            </tr>
+        </tbody>
+    </table>
+
+</section>
+
+<hr>
+
+<section id="render">
+    <h2>Render Tree</h2>
+
+    <p>
+        A <em>Render Tree</em> é criada a partir da combinação do DOM com o CSSOM.
+        Ela contém apenas os elementos visíveis e já com seus estilos aplicados.
+    </p>
+
+    <ol>
+        <li>Leitura do HTML</li>
+        <li>Construção do DOM</li>
+        <li>Leitura do CSS</li>
+        <li>Construção do CSSOM</li>
+        <li>Criação da Render Tree</li>
+        <li>Layout (cálculo de posições)</li>
+        <li>Paint (pintura na tela)</li>
+    </ol>
+
+</section>
+
+<hr>
+
+<section id="layout">
+    <h2>Layout</h2>
+
+    <p>
+        No <mark>Layout</mark>, o navegador calcula tamanho e posição dos elementos.</p>
+    
+    <h2>Paint</h2>    
+        <p>No <mark>Paint</mark>, ocorre a pintura dos pixels na tela.
+    </p>
+
+    <a href="#top">Voltar ao topo</a>
+
+</section>
+
+</main>
+
+<hr>
+
+<aside>
+     <h3>Portais com relevância e referência na Área</h3>
+
+        <p><a href="https://www.tecmundo.com.br/"> TecMundo </a></p>
+        <p><a href="https://olhardigital.com.br/"> Olhar Digital</a></p>
+        <p><a href="https://convergenciadigital.com.br/">Convergência Digital</a></p>
+  
+</aside>
+
+<hr>
+
+<footer>
+    <p>&copy;<em>Gabriel Neves</em></p>
+    <p>Data: <time datetime="2026-03-02">02 de Março de 2026</time></p>
+    <p>
+        Contato: <a href="mailto:gabrielnevesjul1@gmail.com">Enviar Email</a>
+    </p>
+</footer>
+
+</body>
+</html>
